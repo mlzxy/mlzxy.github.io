@@ -120,11 +120,11 @@
 
       <div class="hero__intro">
         <h1>Xinyu Zhang <span class="zh">张鑫语</span></h1>
-        <p class="tagline">Research Scientist at Ai2 building robot policies grounded in 2D/3D visual world understanding.</p>
+        <p class="tagline">Building robot policies grounded in 2D/3D world understanding.</p>
         <div class="hero__bio">
           <p>I am a Research Scientist at <a href="https://allenai.org/">Ai2 (Allen Institute for AI)</a>, working with <a href="https://homes.cs.washington.edu/~fox/">Prof. Dieter Fox</a>.</p>
-          <p>I am also a PhD candidate in Computer Science at Rutgers University, advised by <a href="http://rl.cs.rutgers.edu/">Prof. Abdeslam Boularias</a>.</p>
-          <p>Before joining Rutgers, I worked as a machine learning engineer at Microsoft and Face++; most recently, I interned at Meta Reality Lab.</p>
+          <p>I obtained my PhD in Computer Science at Rutgers University, where I was fortunate to be advised by <a href="http://rl.cs.rutgers.edu/">Prof. Abdeslam Boularias</a>.</p>
+          <p>Before joining Rutgers, I lived a different life as a software engineer at Microsoft and Face++, where I gained exposure to large-scale representation learning, recommender systems, model compression, FPGA programming, and front-end web development.</p>
           <p>I earned my Master&rsquo;s at UC San Diego under <a href="http://dsp.ucsd.edu/~kreutz/">Prof. Ken Kreutz-Delgado</a> and my Bachelor&rsquo;s at the University of Science and Technology of China.</p>
         </div>
         <p class="hero__links">
@@ -159,7 +159,7 @@
     <section class="section research">
       <h2 class="section__title">Research</h2>
       <p>
-        I have published <strong>eight independent first-author papers</strong> in top-tier machine learning, robotics and vision venues — NeurIPS, CVPR, RSS, CoRL and more — spanning robot manipulation policy learning, world modeling, computer vision, 3D reconstruction, and video generation. My research goal is truly <strong>scaling robot learning with world modeling and large-scale dexterous hand dataset</strong>.
+        I have published <strong>nine independent first-author papers</strong> in top-tier machine learning, robotics and vision venues — NeurIPS, CVPR, RSS, CoRL and more — spanning robot manipulation policy learning, world modeling, computer vision, 3D reconstruction, and video generation. My research goal is truly <strong>scaling robot learning with world understanding</strong>.
       </p>
     </section>
 
@@ -171,6 +171,36 @@
 
       <!-- 2026 -->
       <h3 class="year">2026</h3>
+
+      <article class="pub pub--featured pub--poster">
+        <!-- Mini-poster: future prediction + real-robot demo -->
+        <div class="poster" role="group" aria-label="Mini-poster of the NeurIPS 2026 paper">
+          <figure class="poster__cell poster__cell--wide">
+            <video class="poster__autoplay" src="publications/neurips2026/wm_compare.mp4" muted loop playsinline autoplay preload="metadata" width="1160" height="576"></video>
+            <figcaption class="poster__label"><strong>Future prediction.</strong> RLA-WM matches the ground truth, ~300&times; cheaper than video diffusion.</figcaption>
+          </figure>
+          <figure class="poster__cell">
+            <video class="poster__autoplay poster__real" src="publications/neurips2026/real_01.mp4" muted loop playsinline autoplay preload="metadata"></video>
+            <figcaption class="poster__label"><strong>Real robot.</strong> Cup stacking, 15% &rarr; <strong>40%</strong> with RLA.</figcaption>
+          </figure>
+        </div>
+
+        <div class="pub__body">
+          <h4 class="pub__title">Learning Visual Feature-based World Models via Residual Latent Action</h4>
+          <p class="pub__authors">
+            <span class="author--me">Xinyu Zhang</span>, Zhengtong Xu, Yutian Tao, Yeping Wang, Yu She, Abdeslam Boularias
+          </p>
+          <p class="pub__venue">
+            <cite>NeurIPS 2026</cite>
+          </p>
+          <p class="pub__links">
+            <a href="https://arxiv.org/pdf/2605.07079" target="_blank" rel="noopener">PDF</a>
+            <span class="sep">·</span>
+            <a href="https://mlzxy.github.io/rla-wm" target="_blank" rel="noopener">Website &amp; Code</a>
+          </p>
+        </div>
+
+      </article>
 
       <article class="pub pub--featured">
         <div class="pub__media">
@@ -193,69 +223,6 @@
             <span class="sep">·</span>
             <a href="https://mlzxy.github.io/glove2hand" target="_blank" rel="noopener">Website</a>
           </p>
-        </div>
-      </article>
-
-      <article class="pub pub--featured pub--poster">
-        <div class="pub__body">
-          <h4 class="pub__title">Learning Visual Feature-based World Models via Residual Latent Action</h4>
-          <p class="pub__authors">
-            <span class="author--me">Xinyu Zhang</span>, Zhengtong Xu, Yutian Tao, Yeping Wang, Yu She, Abdeslam Boularias
-          </p>
-          <p class="pub__venue">
-            <cite>NeurIPS 2026</cite>
-          </p>
-          <p class="pub__links">
-            <a href="https://arxiv.org/pdf/2605.07079" target="_blank" rel="noopener">PDF</a>
-            <span class="sep">·</span>
-            <a href="https://mlzxy.github.io/rla-wm" target="_blank" rel="noopener">Website &amp; Code</a>
-          </p>
-        </div>
-
-        <!-- Mini-poster: idea → prediction → action (real robot) -->
-        <div class="poster" role="group" aria-label="Mini-poster of the NeurIPS 2026 paper">
-          <div class="poster__head">
-            <span class="poster__kicker">NeurIPS 2026</span>
-            <span><strong>RLA-WM</strong>: world models that predict <em>visual features</em>, not pixels, through a compact <em>Residual Latent Action</em></span>
-          </div>
-
-          <div class="poster__grid">
-            <figure class="poster__cell">
-              <img src="publications/neurips2026/concept.jpg" alt="Four-panel overview: the problem with video world models, RLA autoencoder, dynamics learning in RLA space, and applications" width="1600" height="1036" loading="lazy">
-              <figcaption class="poster__label"><b>1</b><strong>The idea.</strong> RLA is a compact latent action learned from DINO residuals. RLA-WM predicts it with flow matching, then decodes the next state.</figcaption>
-            </figure>
-
-            <figure class="poster__cell">
-              <video class="poster__autoplay" src="publications/neurips2026/wm_compare.mp4" muted loop playsinline autoplay preload="metadata" width="1160" height="576"></video>
-              <div class="poster__clips">
-                <video class="poster__autoplay" src="publications/neurips2026/wm_000034.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                <video class="poster__autoplay" src="publications/neurips2026/wm_000051.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                <video class="poster__autoplay" src="publications/neurips2026/wm_000063.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                <video class="poster__autoplay" src="publications/neurips2026/wm_000084.mp4" muted loop playsinline autoplay preload="metadata"></video>
-                <video class="poster__autoplay" src="publications/neurips2026/wm_000107.mp4" muted loop playsinline autoplay preload="metadata"></video>
-              </div>
-              <figcaption class="poster__label"><b>2</b><strong>Accurate prediction.</strong> From an input frame and actions, RLA-WM imagines future frames that match the ground truth (top), without the hallucinations of video diffusion. Imagined rollouts (bottom).</figcaption>
-            </figure>
-
-            <div class="poster__stats">
-              <div class="poster__stat"><strong>~300&times; cheaper</strong><span>than video diffusion (3.5T vs 1.1P FLOPs)</span></div>
-              <div class="poster__stat"><strong>State of the art</strong><span>among feature-based world models on ManiSkill and IWS</span></div>
-              <div class="poster__stat"><strong>+8.5% success</strong><span>from actionless videos with a minimalist world action model</span></div>
-              <div class="poster__stat"><strong>Visual RL</strong><span>trained entirely inside the world model, no online interaction</span></div>
-            </div>
-
-            <div class="poster__real">
-              <div class="poster__real-text">
-                <span class="poster__label"><b>3</b><strong>Real robot.</strong> Cup stacking on SO-101 with 120 demonstrations.</span>
-                <span class="poster__big"><s>15%</s> &rarr; <em>40%</em></span>
-                <span class="poster__label">success, BC vs. BC + RLA (20 rollouts). RLA also improves VLA-Adapter on LIBERO.</span>
-              </div>
-              <video class="poster__autoplay" src="publications/neurips2026/real_01.mp4" muted loop playsinline autoplay preload="metadata"></video>
-              <video class="poster__autoplay" src="publications/neurips2026/real_03.mp4" muted loop playsinline autoplay preload="metadata"></video>
-              <video class="poster__autoplay" src="publications/neurips2026/real_05.mp4" muted loop playsinline autoplay preload="metadata"></video>
-              <video class="poster__autoplay" src="publications/neurips2026/real_07.mp4" muted loop playsinline autoplay preload="metadata"></video>
-            </div>
-          </div>
         </div>
       </article>
 
