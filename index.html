@@ -145,6 +145,7 @@
     <section class="section news" aria-label="Recent updates">
       <h2 class="section__title">News</h2>
       <ul class="news-list">
+        <li><time datetime="2026-12">2026.12</time> <span>Released <a href="https://allenai.github.io/RobotDLSS/"><em>RobotDLSS</em></a>, sim-to-real rendering from reference images, with code, model and data.</span></li>
         <li><time datetime="2026-09">2026.09</time> <span><em>Residual Latent Action World Model (RLA-WM)</em> accepted to NeurIPS 2026.</span></li>
         <li><time datetime="2026-02">2026.02</time> <span><em>Glove2Hand</em> accepted to CVPR 2026 (Highlight).</span></li>
         <li><time datetime="2025-08">2025.08</time> <span><em>Motion Blender Gaussian Splatting</em> accepted to CoRL 2025.</span></li>
@@ -171,6 +172,43 @@
 
       <!-- 2026 -->
       <h3 class="year">2026</h3>
+
+      <article class="pub pub--featured pub--poster pub--wipe">
+        <!-- Sim-to-real wipe: left of the divider is the simulator input, right is the RobotDLSS render -->
+        <div class="poster" role="group" aria-label="RobotDLSS: simulator input versus rendered output">
+          <figure class="poster__cell">
+            <div class="wipe">
+              <video class="poster__autoplay" src="publications/robotdlss/wipe.mp4" poster="publications/robotdlss/poster.jpg" muted loop playsinline autoplay preload="metadata" width="768" height="432"></video>
+              <span class="wipe__tag wipe__tag--sim">Simulator</span>
+              <span class="wipe__tag wipe__tag--real">RobotDLSS</span>
+            </div>
+            <figcaption class="poster__label"><strong>Sim-to-real rendering.</strong> Sim-only &pi;<sub>0.5</sub> stacks blocks on a real FR3 at <strong>77%</strong>, vs. 40% trained on ray-traced frames.</figcaption>
+          </figure>
+        </div>
+
+        <div class="pub__body">
+          <h4 class="pub__title">RobotDLSS: Sim-to-Real Rendering from Reference Images</h4>
+          <p class="pub__authors">
+            <span class="author--me">Xinyu Zhang</span>, Tobias J&uuml;lg, Naman Shah, Max Argus, Jason Lee, Winson Han, Sumeet Batra, Rohun Tripathi, Jiafei Duan, Dieter Fox
+            <span class="pub__affil"><img src="images/ai2.png" alt="">Ai2</span>
+          </p>
+          <p class="pub__venue">
+            <cite>arXiv 2026</cite>
+          </p>
+          <p class="pub__summary">Give it a simulated robot video and a few photos of the real scene; it renders photorealistic video in which every pixel stays where the simulator put it.</p>
+          <p class="pub__links">
+            <a href="https://arxiv.org/abs/2612.14021" target="_blank" rel="noopener">PDF</a>
+            <span class="sep">·</span>
+            <a href="https://allenai.github.io/RobotDLSS/" target="_blank" rel="noopener">Website</a>
+            <span class="sep">·</span>
+            <a href="https://github.com/allenai/RobotDLSS" target="_blank" rel="noopener">Code</a>
+            <span class="sep">·</span>
+            <a href="https://huggingface.co/allenai/RobotDLSS" target="_blank" rel="noopener">Model</a>
+            <span class="sep">·</span>
+            <a href="https://huggingface.co/datasets/allenai/RobotDLSS-MolmoSpaces" target="_blank" rel="noopener">Dataset</a>
+          </p>
+        </div>
+      </article>
 
       <article class="pub pub--featured pub--poster">
         <!-- Mini-poster: future prediction + real-robot demo -->
@@ -491,7 +529,7 @@
          Footer
          ============================================================ -->
     <footer>
-      <p>Last updated <time datetime="2026-10">October 2026</time>. </p>
+      <p>Last updated <time datetime="2026-12">December 2026</time>. </p>
     </footer>
 
   </main>
