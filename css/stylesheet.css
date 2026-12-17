@@ -749,3 +749,49 @@ footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
   font-weight: 600;
   line-height: 1.4;
 }
+
+/* ============================================================
+   Hero photo: hover / focus / tap crossfades to a second shot
+   ============================================================ */
+
+.hero__photo--swap {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hero__photo--swap img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity .45s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+}
+
+.hero__photo--swap .hero__photo-alt {
+  opacity: 0;
+  transform: scale(1.06);
+}
+
+.hero__photo--swap:focus-visible img:first-child,
+.hero__photo--swap.is-swapped img:first-child { transform: scale(1.04); }
+
+.hero__photo--swap:focus-visible .hero__photo-alt,
+.hero__photo--swap.is-swapped .hero__photo-alt {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hover only where a real pointer hovers; touch screens keep a "sticky"
+   hover after a tap, which would stop a second tap from switching back. */
+@media (hover: hover) {
+  .hero__photo--swap:hover img:first-child { transform: scale(1.04); }
+  .hero__photo--swap:hover .hero__photo-alt { opacity: 1; transform: scale(1); }
+}
+
+.hero__photo--swap:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
