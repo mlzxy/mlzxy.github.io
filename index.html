@@ -13,7 +13,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Xinyu Zhang — Research Scientist, Ai2">
   <meta property="og:description" content="Research Scientist at Ai2 building robot policies grounded in 2D/3D visual world understanding.">
-  <meta property="og:image" content="https://mlzxy.github.io/images/zzandme.jpg">
+  <meta property="og:image" content="https://mlzxy.github.io/images/profile_2026.jpg">
   <meta property="og:url" content="https://mlzxy.github.io/">
   <meta property="profile:first_name" content="Xinyu">
   <meta property="profile:last_name" content="Zhang">
@@ -22,7 +22,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Xinyu Zhang — Research Scientist, Ai2">
   <meta name="twitter:description" content="Research Scientist at Ai2 building robot policies grounded in 2D/3D visual world understanding.">
-  <meta name="twitter:image" content="https://mlzxy.github.io/images/zzandme.jpg">
+  <meta name="twitter:image" content="https://mlzxy.github.io/images/profile_2026.jpg">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@
     "@type": "Person",
     "name": "Xinyu Zhang",
     "alternateName": "张鑫语",
-    "image": "https://mlzxy.github.io/images/zzandme.jpg",
+    "image": "https://mlzxy.github.io/images/profile_2026.jpg",
     "url": "https://mlzxy.github.io/",
     "description": "Research Scientist at Ai2 building robot policies grounded in 2D/3D visual world understanding.",
     "jobTitle": "Research Scientist",
@@ -93,7 +93,7 @@
          ============================================================ -->
     <header class="hero">
       <div class="hero__photo-wrap">
-        <img class="hero__photo" src="images/zzandme.jpg" alt="Xinyu Zhang">
+        <img class="hero__photo" src="images/profile_2026.jpg" alt="Xinyu Zhang">
         <nav class="chips" aria-label="Affiliations">
           <a class="chip" href="https://allenai.org/" target="_blank" rel="noopener">
             <img src="images/ai2.png" alt="" aria-hidden="true">
@@ -145,6 +145,7 @@
     <section class="section news" aria-label="Recent updates">
       <h2 class="section__title">News</h2>
       <ul class="news-list">
+        <li><time datetime="2026-12">2026.12</time> <span>Released the <a href="https://allenai.org/papers/toyblocks"><em>ToyBlocks</em></a> technical report, where I led the VLA generalization study.</span></li>
         <li><time datetime="2026-12">2026.12</time> <span>Released <a href="https://allenai.github.io/RobotDLSS/"><em>RobotDLSS</em></a>, sim-to-real rendering from reference images, with code, model and data.</span></li>
         <li><time datetime="2026-09">2026.09</time> <span><em>Residual Latent Action World Model (RLA-WM)</em> accepted to NeurIPS 2026.</span></li>
         <li><time datetime="2026-02">2026.02</time> <span><em>Glove2Hand</em> accepted to CVPR 2026 (Highlight).</span></li>
@@ -206,6 +207,42 @@
             <a href="https://huggingface.co/allenai/RobotDLSS" target="_blank" rel="noopener">Model</a>
             <span class="sep">·</span>
             <a href="https://huggingface.co/datasets/allenai/RobotDLSS-MolmoSpaces" target="_blank" rel="noopener">Dataset</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pub pub--featured pub--poster pub--tb">
+        <!-- Finding video: train on the left half, test on the right, then held-out success
+             for a fixed vs. randomized start pose (Fig. a of the VLA generalization study) -->
+        <div class="poster" role="group" aria-label="ToyBlocks VLA generalization finding">
+          <figure class="poster__cell">
+            <video class="poster__autoplay poster__clip" src="publications/toyblocks/finding.mp4" poster="publications/toyblocks/finding.jpg" muted loop playsinline autoplay preload="metadata" width="800" height="450"></video>
+            <figcaption class="poster__label"><strong>Key finding.</strong> Randomizing the robot&rsquo;s initial pose and using delta actions are the keys to spatial generalization for VLAs; co-training helps a lot too. Combined, held-out success reaches <strong>84%</strong>, vs. 88% in distribution.</figcaption>
+          </figure>
+        </div>
+
+        <div class="pub__body">
+          <h4 class="pub__title">ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation</h4>
+          <p class="pub__authors">
+            Naman Shah, Yejin Kim, Rohun Tripathi, Sumeet Batra, <span class="author--me">Xinyu Zhang</span>, et al.
+            <span class="pub__affil"><img src="images/ai2.png" alt="">Ai2</span>
+          </p>
+          <p class="pub__venue">
+            <cite>Ai2 Technical Report 2026</cite>
+            <span class="pub__role">Led the VLA generalization study</span>
+          </p>
+          <p class="pub__links">
+            <a href="https://allenai.org/papers/toyblocks" target="_blank" rel="noopener">Tech Report</a>
+            <span class="sep">·</span>
+            <a href="https://allenai.org/blog/toyblocks" target="_blank" rel="noopener">Blog</a>
+            <span class="sep">·</span>
+            <a href="https://allenai.github.io/ToyBlocks/" target="_blank" rel="noopener">Website</a>
+            <span class="sep">·</span>
+            <a href="https://github.com/allenai/ToyBlocks" target="_blank" rel="noopener">Code</a>
+            <span class="sep">·</span>
+            <a href="https://huggingface.co/datasets/allenai/toyblocks-v2-1M-data" target="_blank" rel="noopener">Data</a>
+            <span class="sep">·</span>
+            <a href="https://huggingface.co/collections/allenai/toyblocks" target="_blank" rel="noopener">Models</a>
           </p>
         </div>
       </article>
